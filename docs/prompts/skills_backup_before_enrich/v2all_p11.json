@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p11",
+  "version": "1.0.0",
+  "title": "富士 Pro 400H 日系",
+  "category": "复古",
+  "summary": "明亮空气感的日系胶片。",
+  "description": "明亮空气感的日系胶片。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将照片调成富士 Pro 400H 日系胶片风格：明亮通透的高调曝光、低对比、奶油般的青白色调、柔和的高光与淡雅色彩，空气感强，细腻颗粒。保持人物身份与构图不变，自然光，真实照片，不要过曝死白、不要高饱和。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过曝死白、高饱和、高对比、数码感",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "日系",
+    "胶片",
+    "清新",
+    "空气感",
+    "复古"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p11.png",
+  "enabled": true
+}

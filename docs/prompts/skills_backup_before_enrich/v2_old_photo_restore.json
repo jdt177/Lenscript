@@ -1,0 +1,37 @@
+{
+  "id": "lenscript.v2.old_photo_restore",
+  "version": "1.0.0",
+  "title": "老照片修复 + 上色",
+  "category": "修复",
+  "summary": "破损黑白老照片修复并上色。",
+  "description": "破损黑白老照片修复并上色。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "修复并增强这张老照片：去除划痕、污渍和噪点，修补褪色或破损的区域但保留原始细节；稍微锐化提升清晰度，但要真实；为皮肤、头发和衣服上符合年代的自然的颜色；使用柔和、均衡、不刺眼的背景色。最终效果应像一张被真实修复并上色的老照片，尊重原有样貌。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "风格改变、过度锐化、塑料皮肤、年代错误配色",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "老照片",
+    "修复",
+    "上色"
+  ],
+  "coverAsset": "assets/skills/covers/obj_oldphoto.png",
+  "enabled": true
+}

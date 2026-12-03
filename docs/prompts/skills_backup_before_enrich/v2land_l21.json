@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l21",
+  "version": "1.0.0",
+  "title": "电影感三宫格",
+  "category": "旅行",
+  "summary": "一张风景照做成三格旅行分镜。",
+  "description": "一张风景照做成三格旅行分镜。 适用模型：seedream、gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张风景照片编辑为三宫格电影感旅行写真，三格合成一张图，比例 3:4。第一格大远景：交代环境全貌；第二格中景：聚焦核心景物（可加一个很小的人影做比例参照）；第三格特写：地貌/纹理细节（浪花、岩石、花海）。整体统一色调（青橙/日系/胶片），每格底部可加简短中英字幕，排版干净，电影分镜感，保持原景可辨认。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "四宫格、错位、字幕乱码、色调不统一",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "三宫格",
+    "旅行",
+    "电影感",
+    "分镜"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L21_triptych.png",
+  "enabled": true
+}

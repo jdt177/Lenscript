@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p14",
+  "version": "1.0.0",
+  "title": "电影感青橙调色",
+  "category": "复古",
+  "summary": "普通照片变电影剧照感。",
+  "description": "普通照片变电影剧照感。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "为这张照片做电影感青橙调色：阴影偏青蓝、肤色与高光偏暖橙，提升对比与层次，压暗四周并加轻微暗角，加入细腻胶片颗粒与柔和光晕，让画面更宽更有叙事感。保持人物、五官与构图不变，真实电影剧照质感，不要过饱和、不要脏色。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过饱和、脏色、HDR、塑料",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "电影感",
+    "青橙",
+    "调色",
+    "叙事",
+    "复古"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p14.png",
+  "enabled": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p22",
+  "version": "1.0.0",
+  "title": "杂志情绪人像",
+  "category": "人像",
+  "summary": "时尚杂志编辑大片。",
+  "description": "时尚杂志编辑大片。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份与五官不变，改造成高级时尚杂志情绪人像：深色或低饱和背景、戏剧化的伦勃朗或侧逆光、强烈的面部阴影层次、克制的色调与细腻颗粒；构图留白讲究，人物表情克制有故事感，服装简洁有质感。像时尚杂志内页，不要塑料、不要过度锐化。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "塑料、过度锐化、廉价滤镜、摆拍僵硬",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "杂志",
+    "情绪",
+    "高级",
+    "编辑感",
+    "人像"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p22.png",
+  "enabled": true
+}

@@ -1,0 +1,37 @@
+{
+  "id": "lenscript.v2.p35",
+  "version": "1.0.0",
+  "title": "换背景 / 换天",
+  "category": "合成",
+  "summary": "人物不动，换到新场景/换天空。",
+  "description": "人物不动，换到新场景/换天空。 适用模型：gpt-image-2、nano-banana-pro、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物/主体与现有光线方向、姿势、服装不变，只把背景替换为【黄昏海边/雪山/城市天台/清新草地】。新背景的光线、色温、景深要与人物一致，人物边缘自然融合，保留人物原有阴影方向与地面接触阴影。真实摄影合成感，不要贴图感、不要光线冲突。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "贴图感、边缘生硬、光线不一致、比例失调",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "换背景",
+    "换天",
+    "合成"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p35.png",
+  "enabled": true
+}

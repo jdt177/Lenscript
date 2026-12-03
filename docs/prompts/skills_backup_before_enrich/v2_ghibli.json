@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.ghibli",
+  "version": "1.0.0",
+  "title": "吉卜力动画风",
+  "category": "创意",
+  "summary": "照片转吉卜力动画。",
+  "description": "照片转吉卜力动画。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物发型、五官特征与身份可辨认，把照片转成吉卜力/宫崎骏动画风格：干净的手绘线稿、柔和的水彩背景、通透的天空与云、温暖的阳光与自然元素（草地、微风、树影），人物为大眼睛的动画化但保留我的特征。整体治愈温暖，不要 3D 感、不要变成完全不同的角色。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "3D 渲染、换角色、脏线稿、厚涂、写实",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "吉卜力",
+    "动漫",
+    "宫崎骏",
+    "治愈"
+  ],
+  "coverAsset": "assets/skills/covers/cn_ghibli.png",
+  "enabled": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l08",
+  "version": "1.0.0",
+  "title": "日系清新风景",
+  "category": "风格化",
+  "summary": "干净通透明亮的日系风景。",
+  "description": "干净通透明亮的日系风景。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张风景调成日系清新风：明亮通透的高调曝光、低饱和、奶油般柔和的高光、干净青白色调，清晨或阴天的柔和光线，空气感强，轻微柔焦与胶片颗粒。保持地形与构图不变，真实自然，不要过曝死白、不要高对比。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过曝死白、高对比、油腻、过饱和",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "日系",
+    "清新",
+    "通透",
+    "风景",
+    "风格化"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l08.png",
+  "enabled": true
+}

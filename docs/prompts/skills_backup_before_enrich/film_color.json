@@ -1,0 +1,16 @@
+{
+  "id": "lenscript.color.film.v1",
+  "version": "1.0.0",
+  "title": "胶片色彩",
+  "category": "色彩",
+  "summary": "柔和胶片色调，细腻颗粒与暗部层次",
+  "description": "模拟经典胶片的柔和对比与偏暖肤色，适合街头与人文题材。",
+  "source": { "type": "original", "author": "Lenscript", "url": null, "license": "原创" },
+  "promptTemplate": "请将照片调成柔和的胶片色彩风格：轻微降低整体对比、柔化高光，让肤色偏暖、阴影带一点青绿；保留细腻自然的胶片颗粒与暗部层次，不改变主体与构图。用户补充要求：{{user_prompt}}",
+  "negativePrompt": "避免高饱和廉价滤镜感、过度偏色、涂抹感，避免改变原图内容与人物身份。",
+  "variables": [{ "key": "user_prompt", "label": "补充要求", "type": "text", "default": "", "required": false }],
+  "requires": ["image_input", "image_output", "image_edit"],
+  "tags": ["胶片", "色调", "人文"],
+  "coverAsset": "assets/demo/demo_film.jpg",
+  "enabled": true
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.kodak_portra",
+  "version": "1.0.0",
+  "title": "柯达 Portra 400 胶片",
+  "category": "复古",
+  "summary": "数码照片调成柯达 Portra 400 胶片感。",
+  "description": "数码照片调成柯达 Portra 400 胶片感。 适用模型：gpt-image-2、nano-banana-pro、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张照片調成柯达 Portra 400 胶片质感：柔和低对比、温暖通透的肤色、细腻的青绿暗部与暖黄高光、细腻胶片颗粒、轻微暗角和柔焦高光。保持人物、五官与构图不变，自然光感，真实照片，不要塑料感、不要过度锐化、不要数码味。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "数码感、塑料、过度锐化、HDR、过饱和",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "胶片",
+    "柯达",
+    "人像",
+    "暖调"
+  ],
+  "coverAsset": "assets/skills/covers/cn_kodak_portra.png",
+  "enabled": true
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.natural_retouch",
+  "version": "1.0.0",
+  "title": "自然精修（保脸不假面）",
+  "category": "人像",
+  "summary": "自拍/社交发图/换头像，想更好看但保持本人。",
+  "description": "自拍/社交发图/换头像，想更好看但保持本人。 适用模型：gpt-image-2、nano-banana-pro、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "美化这张人像照片：肤色自然提亮并保留真实肤质与毛孔，优化面部光线使其柔和均匀，轻微淡化黑眼圈与法令纹，背景自然虚化，整体 ins 清新风格。重点是保持人物原始特征、五官比例与骨相，不要过度磨皮、不要瘦脸、不要改变长相，结果要像本人而不是网红脸。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "磨皮感、塑料皮肤、假面、过度美颜、瘦脸、换脸、过度锐化、改变五官",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "人像",
+    "自然",
+    "美颜",
+    "日常"
+  ],
+  "coverAsset": "assets/skills/covers/cn_base_portrait.png",
+  "enabled": true
+}

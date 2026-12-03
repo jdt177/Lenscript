@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p36",
+  "version": "1.0.0",
+  "title": "照片里加角色（圣诞老人）",
+  "category": "合成",
+  "summary": "给生活照自然地加入新角色。",
+  "description": "给生活照自然地加入新角色。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "在这张照片里自然地加入一位真实的圣诞老人：他正小心翼翼地把礼物放进一只大袜子里，动作轻，怕吵醒熟睡的孩子；他知道自己正在被拍照，于是加一个「嘘🤫」的手势。圣诞老人必须与原照片的光线、透视、阴影、景深一致，自然融入场景而不是贴上去。保留原照片其他内容不变。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "sticker look, wrong lighting, flat insert, extra people",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "合成",
+    "加人",
+    "节日",
+    "圣诞"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p36.png",
+  "enabled": true
+}

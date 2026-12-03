@@ -1,0 +1,37 @@
+{
+  "id": "lenscript.land.l03",
+  "version": "1.0.0",
+  "title": "黄金时刻改光",
+  "category": "风景",
+  "summary": "把平淡光线改成日落黄金时刻。",
+  "description": "把平淡光线改成日落黄金时刻。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持画面地形、景物结构与构图不变，将光照调整为温暖的黄金时刻：低角度暖阳从画面右侧斜射，拉长阴影，受光面呈温暖金色、暗部偏冷蓝，增强空气透视与层次。避免整体泛黄、过曝死白与夸张光束。不新增光源或景物，真实自然的光影过渡。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "整体泛黄、过曝、夸张光束、新增景物",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "风景",
+    "光影",
+    "黄金时刻"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l03.png",
+  "enabled": true
+}

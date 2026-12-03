@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p27",
+  "version": "1.0.0",
+  "title": "赛璐璐二次元",
+  "category": "创意",
+  "summary": "标准日式赛璐璐上色动画风。",
+  "description": "标准日式赛璐璐上色动画风。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物发型、五官特征与身份可辨认，把照片转成日式动画赛璐璐风格：清晰利落的线稿、干净的平涂色块与简单高光阴影、明亮的眼睛、背景简化为动画场景。色调清新，画风接近现代 TV 动画。不要写实、不要 3D、不要变成另一个人。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "写实、3D、厚涂、换角色、脏线稿",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "二次元",
+    "赛璐璐",
+    "动漫",
+    "创意"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p27.png",
+  "enabled": true
+}

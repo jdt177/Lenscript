@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p40",
+  "version": "1.0.0",
+  "title": "四格故事漫画",
+  "category": "合成",
+  "summary": "把一段小故事画成四格漫画。",
+  "description": "把一段小故事画成四格漫画。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把这张照片中的主角做成一部四格故事漫画：2x2 网格排版，保持主角身份、发型与服装一致（同一角色）。四格讲一个小故事（如“起床—赶地铁—买咖啡—迟到”），每格有清晰的场景与动作，画风为干净的日系漫画，可在格内加简短中文对白气泡。整体排版整齐、叙事清楚，不要角色每条都长得不一样。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "角色不一致、格子错位、文字乱码、拥挤",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "漫画",
+    "四格",
+    "故事",
+    "分镜",
+    "合成"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p40.png",
+  "enabled": true
+}

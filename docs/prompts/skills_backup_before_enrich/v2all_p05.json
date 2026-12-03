@@ -1,0 +1,37 @@
+{
+  "id": "lenscript.v2.p05",
+  "version": "1.0.0",
+  "title": "牙齿美白 + 眼神光",
+  "category": "人像",
+  "summary": "笑容照牙黄、眼睛没神。",
+  "description": "笑容照牙黄、眼睛没神。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份、五官、表情、姿势与构图完全不变。仅优化两个细节：一是把牙齿自然美白、去黄，保留牙齿真实结构与排列，不要变成假牙；二是在眼睛瞳孔中加入自然眼神光，让眼睛更有神、有通透感。其余皮肤、发型、背景、光线一律不改，真实摄影质感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "假牙、牙齿变形、换脸、过度美白、眼神诡异",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "人像",
+    "笑容",
+    "细节"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p05.png",
+  "enabled": true
+}

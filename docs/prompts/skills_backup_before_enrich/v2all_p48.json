@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p48",
+  "version": "1.0.0",
+  "title": "小红书穿搭封面",
+  "category": "电商",
+  "summary": "女装/穿搭博主封面图。",
+  "description": "女装/穿搭博主封面图。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "生成一张 9:16 竖版小红书穿搭图片：女装模特穿着浅蓝色牛仔外套，内搭白色针织衫，下装米色阔腿裤，面料为柔软牛仔与针织；场景为真实生活方式（咖啡店门口或城市街角），自然光。重点展示领口、袖型、腰线、面料纹理与上身比例，服装主体不被手、包、头发遮挡。真实摄影质感，光线柔和，姿态自然。不要随机品牌 logo、水印、乱码文字、夸张滤镜、身体比例失真或过度磨皮。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "logo、水印、乱码文字、比例失真、过度磨皮",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "穿搭",
+    "小红书",
+    "封面",
+    "9:16",
+    "电商"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p48.png",
+  "enabled": true
+}

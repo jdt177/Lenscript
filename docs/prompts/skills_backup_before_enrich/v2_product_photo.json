@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.product_photo",
+  "version": "1.0.0",
+  "title": "产品图优化",
+  "category": "电商",
+  "summary": "普通产品照优化为电商级。",
+  "description": "普通产品照优化为电商级。 适用模型：gpt-image-2、nano-banana-pro、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "优化这张产品图：采用柔光均匀照明，背景干净简洁（纯色或浅场景），主体居中清晰，材质纹理真实，去除杂乱与反光，提升整体高级质感，适合电商主图/小红书种草图。保持产品本身的款式、颜色、文字与 logo 不变，不要改变产品形状。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "杂乱背景、反光、变形、改变产品、脏污",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "产品",
+    "电商",
+    "主图",
+    "种草图"
+  ],
+  "coverAsset": "assets/skills/covers/obj_product.png",
+  "enabled": true
+}

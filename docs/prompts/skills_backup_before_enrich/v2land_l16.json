@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l16",
+  "version": "1.0.0",
+  "title": "雪国冬日",
+  "category": "风景",
+  "summary": "雪景发灰、氛围不足。",
+  "description": "雪景发灰、氛围不足。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张风景调成雪国冬日氛围：干净的雪面质感与柔和蓝调阴影，清冷通透的空气，远处薄雾与柔和逆光，树枝/建筑覆雪自然，色调偏冷但雪白不灰。保持构图不变，真实摄影，不要死白、不要脏灰。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "死白、脏灰、过曝、偏黄",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "雪景",
+    "冬日",
+    "冷调",
+    "风景"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L16_snow.png",
+  "enabled": true
+}

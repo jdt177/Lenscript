@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l15",
+  "version": "1.0.0",
+  "title": "秋色红叶增强",
+  "category": "风景",
+  "summary": "秋景色彩不够通透。",
+  "description": "秋景色彩不够通透。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "增强这张秋景照片：让红叶/黄叶色彩饱满通透而不失真，增强林间层次与光影，天空干净或保留柔和云层，加入轻微暖调与空气感，真实自然。保持构图不变，不要过饱和、不要油画感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过饱和、油画感、失真、脏",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "秋色",
+    "红叶",
+    "季节",
+    "风景"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l15.png",
+  "enabled": true
+}

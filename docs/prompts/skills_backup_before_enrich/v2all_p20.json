@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p20",
+  "version": "1.0.0",
+  "title": "森系自然光",
+  "category": "人像",
+  "summary": "森林/草地自然光写真。",
+  "description": "森林/草地自然光写真。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份与五官可辨认，改造成森系自然光写真：在森林、草地或山野环境中，斑驳的树影与柔和逆光，绿色调干净通透，人物穿棉麻或浅色连衣裙，空气中有轻微雾气与光斑。真实自然，清新文艺，不要过曝、不要杂乱、不要换脸。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "杂乱背景、过曝、鲜艳浮夸、换脸",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "森系",
+    "自然光",
+    "清新",
+    "文艺",
+    "人像"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p20.png",
+  "enabled": true
+}

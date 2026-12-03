@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p42",
+  "version": "1.0.0",
+  "title": "破损老照片高保真修复（JSON）",
+  "category": "修复",
+  "summary": "高保真修复，锁定身份与构图。",
+  "description": "高保真修复，锁定身份与构图。 适用模型：nano-banana-pro、gpt-image-2。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "{ \"task\": \"image_restoration_upscale\", \"positive_prompt\": \"Restore and enhance the provided image. Preserve original identity, facial structure, proportions and composition. High-fidelity photo restoration, ultra-realistic, natural skin texture, accurate details, professional photographic look. 4K output, sharp but natural focus, modern cinematic lighting, subtle volumetric lighting, professional color grading, depth of field, HDR. Shot on Arri Alexa, raw photo aesthetic, masterpiece.\", \"negative_prompt\": \"Creative reinterpretation, style change, identity alteration, face reshaping, exaggerated features, cartoonish, painting, illustration, over-sharpening, plastic skin, blur, noise, film grain, jpeg artifacts, distortion, bad anatomy, overexposed, underexposed, washed out colors.\" }\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "见 negative_prompt 字段",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "老照片",
+    "修复",
+    "JSON",
+    "高保真"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p42.png",
+  "enabled": true
+}

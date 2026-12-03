@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l29",
+  "version": "1.0.0",
+  "title": "无人机航拍风光",
+  "category": "航拍",
+  "summary": "地面视角照片重构为高空航拍。",
+  "description": "地面视角照片重构为高空航拍。 适用模型：gpt-image-2、nano-banana-pro、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张照片重构为无人机航拍视角：从约 120 米高空俯视或 45° 斜俯拍，广角但避免明显鱼眼畸变，呈现地貌的几何肌理与曲线（海岸线、湖岸、田垄、道路、雪山山脊、森林纹理），光影清晰、层次分明、色彩通透，真实航拍摄影质感。保持原场景的地形、水体与主体可辨认，不新增无关元素、不拼接。若原图缺少航拍信息，则合理推演同一场景的俯视构图。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "鱼眼畸变、拼接、虚假、杂乱、物理错误",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "航拍",
+    "无人机",
+    "俯视",
+    "地貌"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L29_aerial.png",
+  "enabled": true
+}

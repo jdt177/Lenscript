@@ -1,0 +1,16 @@
+{
+  "id": "lenscript.landscape.layers.v1",
+  "version": "1.0.0",
+  "title": "风景层次增强",
+  "category": "风景",
+  "summary": "增强画面层次与光影氛围，保留真实地形",
+  "description": "提升远景空气感与近景细节，强化光影层次，适合山景、湖泊等。",
+  "source": { "type": "original", "author": "Lenscript", "url": null, "license": "原创" },
+  "promptTemplate": "请将照片调整为自然的电影感光影，控制高光、提升画面层次与空气感，增强中远景的细节与色彩过渡；保留原始地形、地貌与构图，不凭空添加或删除景物。用户补充要求：{{user_prompt}}",
+  "negativePrompt": "避免不真实的天空、凭空增加建筑或树木、改变地形结构、过度 HDR。",
+  "variables": [{ "key": "user_prompt", "label": "补充要求", "type": "text", "default": "", "required": false }],
+  "requires": ["image_input", "image_output", "image_edit"],
+  "tags": ["风景", "光影", "层次"],
+  "coverAsset": "assets/demo/demo_landscape.jpg",
+  "enabled": true
+}

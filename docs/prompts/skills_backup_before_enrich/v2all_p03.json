@@ -1,0 +1,37 @@
+{
+  "id": "lenscript.v2.p03",
+  "version": "1.0.0",
+  "title": "布光重塑 / 补光",
+  "category": "人像",
+  "summary": "原图光线暗、平、脏，重塑为专业布光。",
+  "description": "原图光线暗、平、脏，重塑为专业布光。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份、姿势、服装和背景位置不变。重新塑造画面光线：主光从左上 45° 柔和打入，形成自然的明暗过渡；暗部提亮但保留层次，不要死黑；在人物侧后方加入轻微轮廓光，把人物与背景分离。整体通透、干净、有质感，真实摄影感，肤色自然，不要过度 HDR、不要出现明显光斑或脏灰。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "死黑、过曝、HDR、脏灰、塑料感、光斑",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "人像",
+    "光影",
+    "欠曝拯救"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p03.png",
+  "enabled": true
+}

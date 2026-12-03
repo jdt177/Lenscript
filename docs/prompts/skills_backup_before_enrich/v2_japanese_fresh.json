@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.japanese_fresh",
+  "version": "1.0.0",
+  "title": "日系清新写真",
+  "category": "人像",
+  "summary": "干净通透的日系写真感。",
+  "description": "干净通透的日系写真感。 适用模型：gpt-image-2、seedream、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物不变，调成日系清新写真风格：明亮通透的高调曝光、低饱和、奶油般的柔和高光、干净的青白色调，模拟 50mm 定焦浅景深；背景可换成干净的街角或窗边自然光。真实自然，空气感强，不要过曝死白、不要油腻。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过曝死白、高对比、油腻、假面",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "日系",
+    "清新",
+    "写真",
+    "通透"
+  ],
+  "coverAsset": "assets/skills/covers/cn_japanese_fresh.png",
+  "enabled": true
+}

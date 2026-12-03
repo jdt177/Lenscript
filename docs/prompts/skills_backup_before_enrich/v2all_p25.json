@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p25",
+  "version": "1.0.0",
+  "title": "黏土定格动画",
+  "category": "创意",
+  "summary": "照片转黏土/定格动画质感。",
+  "description": "照片转黏土/定格动画质感。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把整个场景重做成温馨的黏土定格动画世界：所有元素都由柔软的塑形黏土制成，有手工捏制的纹理、圆润的形状、指纹痕迹，像定格动画电影一样的柔和打光，暖色粉彩色调，可爱有电影感。保持人物的面部特征可辨认（同一张脸、发型、衣服颜色）。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "photorealistic, glossy plastic, flat lighting, losing identity",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "黏土",
+    "定格",
+    "3D",
+    "可爱",
+    "创意"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p25.png",
+  "enabled": true
+}

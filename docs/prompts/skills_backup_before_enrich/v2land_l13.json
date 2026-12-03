@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l13",
+  "version": "1.0.0",
+  "title": "水墨山水国风",
+  "category": "风格化",
+  "summary": "风景转中国水墨山水。",
+  "description": "风景转中国水墨山水。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张风景转成中国水墨山水画：以留白表现云雾与水面，浓淡墨色勾勒远山层峦与松树/舟桥，笔触写意、墨色晕染自然，整体清雅悠远、有文人画意境；可保留少量淡彩。不要照片写实感、不要西方油画感、不要杂乱。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "照片写实、油画感、杂乱、脏墨",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "水墨",
+    "国风",
+    "山水",
+    "写意",
+    "风格化"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L13_ink.png",
+  "enabled": true
+}

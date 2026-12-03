@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l23",
+  "version": "1.0.0",
+  "title": "水彩旅行明信片",
+  "category": "旅行",
+  "summary": "风景照做成横版水彩明信片。",
+  "description": "风景照做成横版水彩明信片。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "根据上传的风景照片，制作一张横版水彩旅行明信片。保留原图主体、视角和有辨识度的建筑轮廓，将风景转绘为清透的水彩插画，带轻微纸张颗粒和自然笔触。插画放在画面右侧约三分之二区域，边缘柔和融入暖米白纸面，四周留白。左侧用简洁文字排版写上【旅行地点】与【日期】，下方加入三枚从照片中提取的小色块。整体清新舒展，颜色不过分泛黄，不增加原图没有的地标。只输出明信片平面设计，不添加桌面、相框或手持展示效果。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "桌面/相框、泛黄、多余地标、文字乱码",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "明信片",
+    "水彩",
+    "旅行",
+    "插画"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L23_postcard.png",
+  "enabled": true
+}

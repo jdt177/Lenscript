@@ -1,0 +1,17 @@
+{
+  "id": "lenscript.editorial.minimal_zine_poster.v1",
+  "version": "1.0.0",
+  "title": "极简 Zine 海报（Minimal Zine Poster）",
+  "category": "创意",
+  "summary": "竖版 3:5：70–90% 留白 + 一个小型视觉载体 + 一处高纯度色彩强调 + 克制小字，安静独立纸刊感。",
+  "description": "参照 LiamGvchi 的 gc-minimal-zine-poster-v0-3 提取：把照片浓缩成一张留白充足、纸感明显、单一色彩强调的极简编辑海报。",
+  "source": { "type": "curated", "author": "LiamGvchi (gc-minimal-zine-poster-v0-3)", "url": "https://github.com/LiamGvchi/gc-minimal-zine-poster", "license": "开源 Skill 提炼" },
+  "canvasAspectRatio": "3:5",
+  "promptTemplate": "请把上传的照片做成一张竖版 3:5 的「极简 Zine 海报」。\n\n【画布与留白】温暖做旧奶油白纸张，哑光纸纹、细微斑点与扫描噪点，平扫平光、无样机。画面 70%–90% 是留白，呼吸感强。\n\n【视觉重心】把场景浓缩成「一个小而清晰的视觉事件/载体」：一小块照片裁切、纸片、墨块、标本、印刷插图或纹理窗口，偏置放置，约占画布 10%–20%；照片主体保持可识别但很小、很安静。\n\n【色彩强调】只加一个清晰的高纯度色彩区域（从原图提取，如饱和番茄红/钴蓝/柠檬黄），做成平面印刷色块或半透明叠印，作为构图与视觉重心的一部分，不要漂浮装饰；除此之外保持纸色与中性墨。\n\n【字体】克制的小号字体（衬线/打字机/等宽或极简无衬线），只放一行不超过 5 个词的短句（或用户给定文字），低调、像印在纸上；不要长段文字、不要大标题。\n\n【质感】孔版印刷/复印/网点/凸版印刷/扫描纸的瑕疵与颗粒，纸纤维自然，轻微套色误差，平光无 3D。\n\n【禁止】商业广告版式、光亮样机、电影感布光、3D 渲染、霓虹、密集拼贴、复制整张照片、通用图标/船用符号、过多装饰、满版图文。\n\n【气质】安静的日式/韩式独立 ZINE、极简编辑设计、诗意而克制。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "商业广告版式、光亮样机、电影感布光、3D 渲染、霓虹、密集拼贴、复制整张照片、通用图标、船用符号、过多装饰、满版图文、大段文字",
+  "variables": [{ "key": "user_prompt", "label": "补充要求", "type": "text", "default": "", "required": false }],
+  "requires": ["image_input", "image_output", "image_edit"],
+  "tags": ["极简", "Zine", "留白", "纸感", "海报"],
+  "coverAsset": "assets/skills/covers/cover_v2x_minimal_zine_poster.png",
+  "enabled": true
+}

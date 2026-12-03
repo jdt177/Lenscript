@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l05",
+  "version": "1.0.0",
+  "title": "去游客 / 去杂物（景点清理）",
+  "category": "风景",
+  "summary": "热门景点背景全是游客/杂物。",
+  "description": "热门景点背景全是游客/杂物。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "请清理这张景点照片的背景：保留【主体/指定人物/建筑】与需要保留的同行者，移除其余背景游客和【杂物】。根据周围环境自然补全被遮挡区域，让地面纹理、建筑线条、植被与光影衔接合理。不要改变保留主体的五官/结构/位置，保持原图构图、比例与色调，不要新增景物。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "删错主体、重复纹理、涂抹、新增景物",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "去游客",
+    "去杂物",
+    "清理",
+    "风景"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l05.png",
+  "enabled": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.triptych",
+  "version": "1.0.0",
+  "title": "电影感三宫格",
+  "category": "合成",
+  "summary": "一张图拼三格分镜+中英字幕。",
+  "description": "一张图拼三格分镜+中英字幕。 适用模型：seedream、gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将参考图编辑为一张三宫格胶片质感艺术感写真，三格合成一张图，比例 3:4，人物与脸保持一致（同一张脸、可辨认）。第一格近景：上半身侧背影，风吹起头发，发丝凌乱，底部居中添加中英字幕「山的后面是什么？-What's beyond the mountain?-」。第二格中景：人物手持一束花，侧身站在海边傍晚，看向手中的花，风吹动头发，字幕「你不用告诉我-You don't have to tell me-」。第三格大特写：人物脸部位于画面偏左，微笑看向镜头，风吹发丝，字幕「我会自己去看-I will go see for myself-」。整体色调清冷，富士胶片质感，海边沙滩傍晚，字幕位于每格底部居中，排版干净，电影分镜感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "四宫格、错位、字幕乱码、脸不一致、拥挤",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "三宫格",
+    "电影感",
+    "分镜",
+    "爆款",
+    "小红书"
+  ],
+  "coverAsset": "assets/skills/covers/cn_triptych.png",
+  "enabled": true
+}

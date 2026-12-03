@@ -1,0 +1,37 @@
+{
+  "id": "lenscript.v2.p37",
+  "version": "1.0.0",
+  "title": "双人合影合成",
+  "category": "合成",
+  "summary": "两张单人照合成一张自然合影。",
+  "description": "两张单人照合成一张自然合影。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把两张参考图里的两位人物合成到同一张自然合影中：保持两人各自的脸、发型、身材与服装完全不变（不要换脸）。调整两人的比例、朝向与站位，使其像真实同框；统一光线方向与色温，给两人加上一致的环境光与自然的接触阴影，背景融合统一。真实摄影感，不要拼接感、不要比例失调。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "拼接感、换脸、比例失调、光线冲突、多余肢体",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "合影",
+    "合成",
+    "多图"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p37.png",
+  "enabled": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p39",
+  "version": "1.0.0",
+  "title": "拍立得 / 胶片拼贴",
+  "category": "合成",
+  "summary": "把照片做成一墙拍立得拼贴。",
+  "description": "把照片做成一墙拍立得拼贴。 适用模型：gpt-image-2。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把这张照片做成一面拍立得/胶片照片墙拼贴：多张同一人物不同角度的拍立得相纸错落排列，白色相纸边框、下方留白可写手写日期或短句，背景为木质墙面或软木板，用胶带或图钉固定，轻微投影与纸张质感，暖色生活氛围。保持人物身份一致，整体手账感、温暖、真实。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "杂乱、重复同一张、糊、塑料",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "拍立得",
+    "拼贴",
+    "胶片",
+    "手账",
+    "合成"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p39.png",
+  "enabled": true
+}

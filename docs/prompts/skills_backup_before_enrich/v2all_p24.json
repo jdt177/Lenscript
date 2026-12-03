@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p24",
+  "version": "1.0.0",
+  "title": "Q 版迷你分身互动",
+  "category": "创意",
+  "summary": "真人照周围环绕迷你小人。",
+  "description": "真人照周围环绕迷你小人。 适用模型：gpt-image-2。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把这张照片变成一个迷你小人世界：保留原照片完全不变，在人物周围加入多个迷你 3D 小人，动作各不相同——一个坐在肩膀上、一个坐在包上、一个挥手、一个模仿我的姿势、一个在旁边探索。保留真实光影、景深与温暖情绪，把小人们自然融入画面。标题：Tiny Moments Beside Me。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "redrawn photo, flat stickers, wrong shadows, duplicated faces",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "Q版",
+    "分身",
+    "互动",
+    "可爱",
+    "创意"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p24.png",
+  "enabled": true
+}

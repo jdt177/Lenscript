@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l26",
+  "version": "1.0.0",
+  "title": "旅行九宫格城市日记",
+  "category": "旅行",
+  "summary": "一组城市旅行照做成 3x3 日记拼图。",
+  "description": "一组城市旅行照做成 3x3 日记拼图。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "生成一张 1:1 比例的 3x3 九宫格旅行日记拼图，整体呈现真实手机日常快照质感（自然手机压缩噪点、轻微动态模糊、不均匀自然光、随意倾斜构图），拒绝影楼精修假面感。九个格子分别表现同一趟城市旅行的不同瞬间：①地标前仰拍 ②夜市霓虹回头笑 ③公园长椅斑驳阳光 ④街头小吃 ⑤美术馆展厅 ⑥老城巷弄回眸 ⑦桥上漫步 ⑧高处俯瞰城市天际线 ⑨红砖街区街拍。各格姿态与光线丰富多元，色调统一，生活化有旅行动态感。若含人物，保持同一身份特征（同一发型与气质），不要每格变脸。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "影楼感、每格变脸、九宫格错位、过曝",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "九宫格",
+    "城市",
+    "日记",
+    "拼图",
+    "旅行"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l26.png",
+  "enabled": true
+}

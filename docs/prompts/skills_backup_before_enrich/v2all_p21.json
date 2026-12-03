@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p21",
+  "version": "1.0.0",
+  "title": "甜美元气写真",
+  "category": "人像",
+  "summary": "甜美元气少女风。",
+  "description": "甜美元气少女风。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份与五官可辨认，改造成甜美元气写真：明亮温暖的光线、粉色与浅蓝的柔和配色、干净通透的皮肤、甜美笑容与活泼姿态，可加少量可爱小道具（如气球、花束、冰淇淋）。整体像日系少女写真，清新不做作，不要过度磨皮、不要变成另一个人。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过度磨皮、换脸、暗淡、油腻",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "甜美",
+    "元气",
+    "少女",
+    "明亮",
+    "人像"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p21.png",
+  "enabled": true
+}

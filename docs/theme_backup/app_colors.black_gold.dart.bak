@@ -1,0 +1,45 @@
+import 'package:material_ui/material_ui.dart';
+
+/// Lenscript 曜石暗色（Obsidian）色彩系统。
+/// 所有颜色均来自设计 Token，禁止在业务代码里散落魔法色值。
+class AppColors {
+  AppColors._();
+
+  // 背景与表面
+  static const Color background = Color(0xFF0B0B0C);
+  static const Color surface = Color(0xFF1A1A1D);
+  static const Color surfaceElevated = Color(0xFF242428);
+  static const Color surfaceHigh = Color(0xFF2E2E33);
+  static const Color divider = Color(0xFF323237);
+
+  // 品牌金
+  static const Color primary = Color(0xFFF8D24B);
+  static const Color primaryPressed = Color(0xFFE2B83D);
+  static const Color primaryOn = Color(0xFF101011);
+
+  // 文字
+  static const Color textPrimary = Color(0xFFF5F5F6);
+  static const Color textSecondary = Color(0xFFAAAAB2);
+  static const Color textTertiary = Color(0xFF75757D);
+
+  // 辅助色
+  static const Color accentCool = Color(0xFF7CA6FF);
+  static const Color success = Color(0xFF66C48F);
+  static const Color error = Color(0xFFFF746A);
+  static const Color warning = Color(0xFFF2B84B);
+
+  static const Color scrim = Color(0x99000000);
+
+  /// 金色主按钮渐变
+  static const List<Color> goldGradient = <Color>[
+    Color(0xFFFFE27A),
+    Color(0xFFF8D24B),
+  ];
+
+  /// 卡片顶部轻微高光的描边
+  static const Color cardBorder = Color(0x14FFFFFF);
+  static const Color cardBorderStrong = Color(0x22FFFFFF);
+
+  /// 金色发光（用于主 CTA 的柔和阴影）
+  static const Color goldGlow = Color(0x33F8D24B);
+}

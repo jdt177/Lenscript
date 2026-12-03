@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l14",
+  "version": "1.0.0",
+  "title": "赛博朋克城市夜景",
+  "category": "风格化",
+  "summary": "城市夜景转赛博朋克。",
+  "description": "城市夜景转赛博朋克。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张城市夜景改造成赛博朋克风格：潮湿反光的街道、密集霓虹招牌（粉紫青为主）、雨雾中的体积光与光晕、未来感建筑与全息元素，高对比电影级打光，暗部保留细节。保持原有建筑轮廓与构图可辨认，不要过曝、不要廉价糊。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过曝、廉价霓虹、糊、建筑变形",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "赛博朋克",
+    "城市",
+    "夜景",
+    "霓虹",
+    "风格化"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l14.png",
+  "enabled": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l02",
+  "version": "1.0.0",
+  "title": "国家地理级旅行照增强",
+  "category": "风景",
+  "summary": "普通旅行照提升为风光大片质感。",
+  "description": "普通旅行照提升为风光大片质感。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "按国家地理风光摄影师的标准增强这张旅行照片：强化山体、水面、植被的细节与质感，平衡天空与前景的曝光（可用自然渐变过渡），增强自然色彩与大气透视纵深，加入微妙的空气感与光线层次。保持真实、不添加任何人工元素，不改变构图与主体，输出高解析、自然克制的纪实风光质感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "人工元素、过饱和、HDR 生硬、改变构图、塑料",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "风光",
+    "纪实",
+    "质感",
+    "国家地理",
+    "风景"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l02.png",
+  "enabled": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l11",
+  "version": "1.0.0",
+  "title": "胶片风光",
+  "category": "风格化",
+  "summary": "风光调成胶片质感。",
+  "description": "风光调成胶片质感。 适用模型：gpt-image-2、nano-banana-pro、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张风光调成【柯达 Portra 400 / 富士 Pro 400H】胶片质感：柔和低对比、自然通透的色调、细腻胶片颗粒、暖调高光与偏青暗部、轻微暗角与柔焦高光。保持地形与构图不变，真实自然，不要数码锐利感、不要过饱和。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "数码感、过饱和、过锐、塑料",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "胶片",
+    "风光",
+    "柯达",
+    "富士",
+    "风格化"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L11_film.png",
+  "enabled": true
+}

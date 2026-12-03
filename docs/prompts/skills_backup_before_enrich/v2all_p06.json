@@ -1,0 +1,37 @@
+{
+  "id": "lenscript.v2.p06",
+  "version": "1.0.0",
+  "title": "自然瘦脸塑形",
+  "category": "人像",
+  "summary": "想微调脸型轮廓但不想换个人。",
+  "description": "想微调脸型轮廓但不想换个人。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份、五官、表情、发型与背景不变，做轻微、自然的轮廓优化：略微收紧下颌线与脸颊轮廓，让脸型更精致立体，但变化幅度要小，必须仍能一眼认出是本人。不要大幅削骨、不要改成锥子脸、不要改变五官比例与眼距。真实摄影，皮肤自然。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "锥子脸、换脸、削骨、五官移位、比例失真",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "人像",
+    "瘦脸",
+    "轮廓"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p06.png",
+  "enabled": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l07",
+  "version": "1.0.0",
+  "title": "电影感青橙风光",
+  "category": "风格化",
+  "summary": "普通风光调成电影剧照感。",
+  "description": "普通风光调成电影剧照感。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "为这张风光照片做电影感青橙调色：阴影偏青蓝、阳光与高光偏暖橙，增强对比与空气透视，加深天际与暗部并保留层次，加入细腻胶片颗粒与轻微暗角，画面更宽更有叙事感。保持地形与构图不变，真实电影风光，不要过饱和、不要脏色。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过饱和、脏色、HDR、畸变",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "电影感",
+    "青橙",
+    "风光",
+    "调色",
+    "风格化"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L07_tealorange.png",
+  "enabled": true
+}

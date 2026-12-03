@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l22",
+  "version": "1.0.0",
+  "title": "旅行海报 · 城市打卡冰箱贴（Color Walk）",
+  "category": "旅行",
+  "summary": "旅行照做成上下分区+建筑冰箱贴卡片。",
+  "description": "旅行照做成上下分区+建筑冰箱贴卡片。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "请根据我提供的真实照片，生成一张上下分区的旅行摄影海报，整体参考「城市打卡 / 建筑冰箱贴 / 极简拼贴」风格。画面为竖版 3:4，上下各占约 50%。上半部分为极简纯色背景，从下半部分真实照片中提取最有识别度的主体建筑元素（窗户、门廊、立面、拱门、屋顶、阳台等），转化为简约的「冰箱贴式建筑图标」：保留核心轮廓与标志特征、造型干净有轻微立体感和投影、白色或浅色描边、细节适度简化，图标位于上半部分居中偏上、尺寸较小、周围大量留白；背景颜色取自照片中最主要、最饱和的记忆色，纯色不用渐变。下半部分保留原图，不修改。图标下方加一行优雅的白色英文「{City} {2026}」。整体像高级旅行摄影卡片：真实照片 + 极简建筑冰箱贴 + 主色背景 + 轻盈文字，清爽明亮有城市漫游感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "渐变、复杂图案、拼贴错乱、文字乱码",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "旅行",
+    "海报",
+    "冰箱贴",
+    "极简"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l22.png",
+  "enabled": true
+}

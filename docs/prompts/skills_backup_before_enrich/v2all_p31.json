@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p31",
+  "version": "1.0.0",
+  "title": "赛博朋克街道",
+  "category": "创意",
+  "summary": "夜色街拍转赛博朋克。",
+  "description": "夜色街拍转赛博朋克。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把这张照片改造成赛博朋克夜景：潮湿反光的街道、密集的霓虹灯牌（粉紫青为主）、雨雾中的光晕与体积光、未来感建筑与招牌，人物保留原有身份、姿势与服装轮廓，可加入轻微科技感配饰。电影级打光，高对比高细节，不要过曝、不要换脸。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过曝、换脸、廉价霓虹、糊",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "赛博朋克",
+    "霓虹",
+    "未来",
+    "夜景",
+    "创意"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p31.png",
+  "enabled": true
+}

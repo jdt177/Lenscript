@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l28",
+  "version": "1.0.0",
+  "title": "旅行手账手绘日记",
+  "category": "旅行",
+  "summary": "照片加手绘日记排版装饰。",
+  "description": "照片加手绘日记排版装饰。 适用模型：gpt-image-2。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保留这张照片的原始内容、构图和真实质感，为它添加简洁的手绘旅行日记排版。在画面空白处写上【假期慢慢过】，使用自然随性的手写字，文字清楚易读。围绕照片实际内容，加入少量细线箭头、小星星或简笔小图案，以白色为主，搭配一种与原图协调的点缀色。避开人物面部、食物和重要主体，装饰疏朗、不铺满画面。不改动人物长相，不把照片转成插画，不添加其他文字。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "铺满装饰、错字、改脸、插画化",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "手账",
+    "手绘",
+    "旅行",
+    "日记"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l28.png",
+  "enabled": true
+}

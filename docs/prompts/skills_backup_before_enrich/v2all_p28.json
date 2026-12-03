@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p28",
+  "version": "1.0.0",
+  "title": "立体纸雕",
+  "category": "创意",
+  "summary": "多层剪纸立体画。",
+  "description": "多层剪纸立体画。 适用模型：gpt-image-2。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把场景做成多层立体纸雕：每一个元素都由多层堆叠的哑光卡纸剪裁构成，纸张的层叠边缘清晰可见，靠层叠而非实体塑造来表现体积与厚度；柔和的暖色方向性打光投下真实投影，显出纸层的厚度与深度。整体手工、温暖、有立体书感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "solid sculpting, flat, photoreal, plastic",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "纸雕",
+    "拼贴",
+    "立体",
+    "手工",
+    "创意"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p28.png",
+  "enabled": true
+}

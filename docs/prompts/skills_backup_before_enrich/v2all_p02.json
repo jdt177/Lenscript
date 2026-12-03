@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p02",
+  "version": "1.0.0",
+  "title": "皮肤与发丝质感增强",
+  "category": "人像",
+  "summary": "成片皮肤斑驳、头发糊，只提质感和清晰度。",
+  "description": "成片皮肤斑驳、头发糊，只提质感和清晰度。 适用模型：nano-banana-pro、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份、五官结构、姿势、服装和构图完全不变。只增强皮肤微纹理与发丝结构，使其自然真实：皮肤保留毛孔与细微光泽，头发根根分明有光泽。应用准确的黑白对比（最暗的阴影仍暗于最亮的高光），让脸看起来干净而不像修过。不要改变脸型、不要增减五官、不要磨皮成塑料感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "plastic skin, over-smoothing, identity change, reshaped face, blur",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "人像",
+    "质感",
+    "清晰",
+    "不换脸"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p02.png",
+  "enabled": true
+}

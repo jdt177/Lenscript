@@ -1,0 +1,16 @@
+{
+  "id": "lenscript.repair.quality_enhance.v1",
+  "version": "1.0.0",
+  "title": "画质增强",
+  "category": "修复",
+  "summary": "提升清晰度与细节，抑制噪点，保留真实过渡",
+  "description": "适用于略有模糊、细节不足的照片，增强清晰度与局部对比，但避免过度锐化产生光晕。",
+  "source": { "type": "original", "author": "Lenscript", "url": null, "license": "原创" },
+  "promptTemplate": "请对输入照片进行画质增强：提升整体清晰度与细节层次，适度增强局部对比，抑制噪点但保留真实自然过渡；保持原有构图、色彩关系与主体形态不变。用户补充要求：{{user_prompt}}",
+  "negativePrompt": "避免过度锐化、塑料感磨皮、出现光晕或伪影，避免改变原图内容。",
+  "variables": [{ "key": "user_prompt", "label": "补充要求", "type": "text", "default": "", "required": false }],
+  "requires": ["image_input", "image_output", "image_edit"],
+  "tags": ["清晰度", "细节", "修复"],
+  "coverAsset": "assets/demo/demo_quality.jpg",
+  "enabled": true
+}

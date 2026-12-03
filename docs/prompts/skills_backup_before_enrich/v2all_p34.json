@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p34",
+  "version": "1.0.0",
+  "title": "壁画分身心形互动",
+  "category": "合成",
+  "summary": "真人与墙上壁画动手拼心形。",
+  "description": "真人与墙上壁画动手拼心形。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "超写实电影感照片：一位年轻女性和墙上自己的壁画分身用拇指与食指各比半个心形，拼成一个完整爱心，形成街头艺术错觉。Face match 100%。壁画：砖墙上画着同一个女人的巨幅超写实画像，同样发型同样服装，右手抬比半个心形，颜料下透出砖纹。真人：同一张脸、同样发型、同样服装，站在人行道上面对壁画，左手抬起补上另一半心形，指尖几乎相触，完美对齐。环境：涂鸦砖墙的都市小巷、人行道、柔和自然光。风格：真实色彩、DSLR 8K、9:16 竖版、错视、强制透视、壁画与真人同款衣服。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "different face, misaligned hands, wrong outfit, flat sticker",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "壁画",
+    "错觉",
+    "街拍",
+    "互动",
+    "合成"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p34.png",
+  "enabled": true
+}

@@ -1,0 +1,16 @@
+{
+  "id": "lenscript.light.night_denoise.v1",
+  "version": "1.0.0",
+  "title": "夜景降噪",
+  "category": "光影",
+  "summary": "压制高感噪点，保留霓虹与暗部细节",
+  "description": "针对夜景高感照片，降低彩色噪点与涂抹，保留灯光色彩与暗部层次。",
+  "source": { "type": "original", "author": "Lenscript", "url": null, "license": "原创" },
+  "promptTemplate": "请优化这张夜景照片：显著抑制高感噪点与彩色噪点，保留霓虹与灯光的原始色彩，提亮暗部但保持夜景氛围，恢复建筑与窗格细节；不改变主体与构图。用户补充要求：{{user_prompt}}",
+  "negativePrompt": "避免把夜晚过度提亮成白天、灯光溢色、细节被涂抹成塑料感。",
+  "variables": [{ "key": "user_prompt", "label": "补充要求", "type": "text", "default": "", "required": false }],
+  "requires": ["image_input", "image_output", "image_edit"],
+  "tags": ["夜景", "降噪", "光影"],
+  "coverAsset": "assets/demo/demo_night.jpg",
+  "enabled": true
+}

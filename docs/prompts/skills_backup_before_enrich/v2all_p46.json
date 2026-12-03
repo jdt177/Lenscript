@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p46",
+  "version": "1.0.0",
+  "title": "去路人 / 去杂物",
+  "category": "修复",
+  "summary": "照片里有路人或杂物，想清理干净。",
+  "description": "照片里有路人或杂物，想清理干净。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物/主体与整体构图不变，移除画面中的路人、电线、垃圾桶等杂物，用合理的背景纹理自然填补被移除区域，保持光线、透视与景深一致。清理后的区域不能有明显修补痕迹，真实摄影感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "修补痕迹、重复纹理、涂抹、光线不一致",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "去路人",
+    "去杂物",
+    "清理",
+    "修复"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p46.png",
+  "enabled": true
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.retro_80s",
+  "version": "1.0.0",
+  "title": "80 年代复古",
+  "category": "复古",
+  "summary": "个人/情侣/家庭照穿越回 80 年代。",
+  "description": "个人/情侣/家庭照穿越回 80 年代。 适用模型：gpt-image-2。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物面部、五官与身份可辨认，把照片改造成真实的 1980 年代照片：蓬松的复古发型、80 年代标志性服装（高腰牛仔裤、亮色夹克、夸张耳环、statement 配饰）、复古妆容；画面带老胶片颗粒、直射闪光、略微褪色的年代色、边角有轻微老照片磨损。像真正在 1985 年拍的照片，不要改变脸、不要让人认不出。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "现代物品、换脸、塑料皮肤、过饱和、数码感",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "复古",
+    "80s",
+    "爆款",
+    "年代"
+  ],
+  "coverAsset": "assets/skills/covers/cn_retro_80s.png",
+  "enabled": true
+}

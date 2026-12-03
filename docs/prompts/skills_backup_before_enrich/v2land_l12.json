@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l12",
+  "version": "1.0.0",
+  "title": "高级黑白风光",
+  "category": "风格化",
+  "summary": "风光转大师级黑白。",
+  "description": "风光转大师级黑白。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张风光转为高级黑白摄影：丰富的灰阶层次、深邃暗部与干净高光、强烈明暗结构、细腻胶片颗粒，突出山脊、云层与地面的形体与光影。保持构图不变，像大师级黑白风光，不要死黑一片、不要灰蒙、不要过度锐化。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "死黑、灰蒙、过度锐化、噪点",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "黑白",
+    "风光",
+    "高级",
+    "灰阶",
+    "风格化"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l12.png",
+  "enabled": true
+}

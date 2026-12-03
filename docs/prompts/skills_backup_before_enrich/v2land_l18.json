@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l18",
+  "version": "1.0.0",
+  "title": "海边日落长曝",
+  "category": "风景",
+  "summary": "海边照普通，想做长曝大片。",
+  "description": "海边照普通，想做长曝大片。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张海边照片处理成长曝光效果：海面丝滑雾化、礁石与海岸清晰，天空长曝流云，日落或蓝调时刻的柔和暖冷过渡，整体宁静宏大。保持构图不变，真实摄影长曝光质感，不要糊掉主体、不要塑料。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "糊掉主体、塑料、过曝、畸变",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "海边",
+    "日落",
+    "长曝光",
+    "风景"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l18.png",
+  "enabled": true
+}

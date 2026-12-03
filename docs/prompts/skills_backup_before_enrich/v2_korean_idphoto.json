@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.korean_idphoto",
+  "version": "1.0.0",
+  "title": "韩系证件照",
+  "category": "人像",
+  "summary": "求职/证件用韩系精修证件照。",
+  "description": "求职/证件用韩系精修证件照。 适用模型：gpt-image-2、seedream、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物五官与身份不变，制作韩系证件照：纯白或浅灰背景，柔和均匀的正面布光，皮肤干净通透有光泽，头发整齐服帖，自然微笑，构图端正（头顶留白适中、头肩比例标准），穿着正装或衬衫。真实摄影，不要过度美颜、不要歪斜、不要背景杂乱。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "假面、过度磨皮、背景杂乱、歪斜、比例失调",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "韩系",
+    "证件照",
+    "人像",
+    "正装"
+  ],
+  "coverAsset": "assets/skills/covers/cn_korean_idphoto.png",
+  "enabled": true
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p44",
+  "version": "1.0.0",
+  "title": "黑白照片上色",
+  "category": "修复",
+  "summary": "纯黑白照片自然上色。",
+  "description": "纯黑白照片自然上色。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "给这张黑白照片自然上色：根据年代与场景推断真实合理的颜色，肤色自然、衣物与背景符合时代，保留原有明暗层次与细节，色彩饱和度克制真实，不要出现地区性或年代错误的颜色。保持人物身份与构图完全不变。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "颜色错误、过饱和、塑料、改变身份",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "上色",
+    "黑白",
+    "老照片",
+    "修复"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p44.png",
+  "enabled": true
+}

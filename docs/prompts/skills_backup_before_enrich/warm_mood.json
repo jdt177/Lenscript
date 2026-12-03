@@ -1,0 +1,16 @@
+{
+  "id": "lenscript.color.warm_mood.v1",
+  "version": "1.0.0",
+  "title": "暖色氛围",
+  "category": "色彩",
+  "summary": "温暖黄昏光线，柔化高光，营造氛围感",
+  "description": "把画面推向温暖黄昏氛围，柔化高光、提升暖色，适合生活与旅拍。",
+  "source": { "type": "original", "author": "Lenscript", "url": null, "license": "原创" },
+  "promptTemplate": "请将照片调整为温暖的黄昏氛围：整体色温偏暖，柔化高光、提升暖色调的层次，营造柔和氛围光；保持主体清晰与自然肤色，不改变构图与人物特征。用户补充要求：{{user_prompt}}",
+  "negativePrompt": "避免整体发黄发灰、肤色蜡黄、丢失暗部细节。",
+  "variables": [{ "key": "user_prompt", "label": "补充要求", "type": "text", "default": "", "required": false }],
+  "requires": ["image_input", "image_output", "image_edit"],
+  "tags": ["暖色", "氛围", "黄昏"],
+  "coverAsset": "assets/demo/demo_warm.jpg",
+  "enabled": true
+}

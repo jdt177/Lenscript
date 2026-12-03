@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l04",
+  "version": "1.0.0",
+  "title": "天空替换·换天",
+  "category": "风景",
+  "summary": "天空死白/平淡，换成有层次的天空。",
+  "description": "天空死白/平淡，换成有层次的天空。 适用模型：gpt-image-2、nano-banana-pro、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持地面景物与构图不变，只替换天空为【壮观火烧云日落 / 万里晴空积云 / 银河星空】。新天空的光线方向与色温必须匹配地面受光（如日落则暖调），云层透视自然，地面反光与阴影合理，天与地边缘融合无痕迹。真实摄影合成感，不要贴图感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "贴图感、光线冲突、边缘生硬、云失真",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "换天",
+    "天空",
+    "合成",
+    "风景"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L04_sky.png",
+  "enabled": true
+}

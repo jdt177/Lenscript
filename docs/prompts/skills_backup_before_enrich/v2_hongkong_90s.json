@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.hongkong_90s",
+  "version": "1.0.0",
+  "title": "90s 港风复古",
+  "category": "复古",
+  "summary": "王家卫式港风复古。",
+  "description": "王家卫式港风复古。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份与五官可辨认，改造成 1990 年代港风写真：浓郁的暖色与青绿交织的霓虹色调、柔焦和轻微光晕、颗粒感、大波浪卷发与红唇、复古皮夹克或缎面裙。光影暧昧、有电影叙事感，像 90 年代港片剧照，不要换脸、不要现代感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "现代感、换脸、数码清晰、过曝",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "港风",
+    "90s",
+    "复古",
+    "氛围"
+  ],
+  "coverAsset": "assets/skills/covers/cn_hongkong_90s.png",
+  "enabled": true
+}

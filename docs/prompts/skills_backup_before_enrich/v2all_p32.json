@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p32",
+  "version": "1.0.0",
+  "title": "3D 手办 / 公仔",
+  "category": "创意",
+  "summary": "人物变 3D 潮玩手办。",
+  "description": "人物变 3D 潮玩手办。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物的发型、服装与特征可辨认，把其做成精致 3D 潮玩手办/公仔：光滑的搪胶或树脂材质、圆润可爱的比例（大头）、精细的服装与配饰细节、干净棚拍打光与柔和投影，放在透明展示底座上。3D 渲染质感，可爱精致，不要写实真人。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "写实真人、粗糙、脏材质、变形",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "手办",
+    "3D",
+    "公仔",
+    "潮玩",
+    "创意"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p32.png",
+  "enabled": true
+}

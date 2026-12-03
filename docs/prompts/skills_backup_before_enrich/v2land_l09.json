@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l09",
+  "version": "1.0.0",
+  "title": "新海诚动漫天空",
+  "category": "风格化",
+  "summary": "照片转新海诚式超现实天空。",
+  "description": "照片转新海诚式超现实天空。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "新海诚风格动漫风景：【场景，如雨后傍晚的城市天桥】。缀有体积云与耶稣光的明媚或绚烂天空，暖橙与冷紫的柔和马卡龙配色，水面/地面超精细倒影，通透的空气与光晕，富有情感氛围，电影级动漫背景，4K 细节。保持原图地形与主体轮廓可辨认，不要 3D 感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "3D 感、写实照片、脏色、糊",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "新海诚",
+    "动漫",
+    "天空",
+    "治愈",
+    "风格化"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L09_shinkai.png",
+  "enabled": true
+}

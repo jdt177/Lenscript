@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p15",
+  "version": "1.0.0",
+  "title": "高级黑白",
+  "category": "复古",
+  "summary": "做高级情绪黑白人像。",
+  "description": "做高级情绪黑白人像。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张人像转为高级黑白摄影：丰富的灰阶层次、深邃的暗部与干净的高光、细腻胶片颗粒，强化面部轮廓与眼神，背景深色压暗突出人物。保持人物身份、五官与构图不变，像大师级黑白人像，不要死黑一片、不要灰蒙蒙、不要过度锐化。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "死黑、灰蒙、过度锐化、噪点、换脸",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "黑白",
+    "高级",
+    "情绪",
+    "复古"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p15.png",
+  "enabled": true
+}

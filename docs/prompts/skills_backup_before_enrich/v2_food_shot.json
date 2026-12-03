@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.food_shot",
+  "version": "1.0.0",
+  "title": "美食种草图",
+  "category": "电商",
+  "summary": "菜品/饮品拍照优化。",
+  "description": "菜品/饮品拍照优化。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "优化这张美食照片：提升食物质感与光泽（如油脂、酱汁、蒸汽），自然提亮并增强色泽，背景干净不抢主体，使用暖色调、柔和自然光与轻微景深虚化，营造诱人、适合小红书种草的氛围。保持食物本身的样子与份量不变，不要造假、不要过度饱和。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过度饱和、造假、杂乱背景、塑料感",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "美食",
+    "种草",
+    "小红书",
+    "暖调"
+  ],
+  "coverAsset": "assets/skills/covers/obj_food.png",
+  "enabled": true
+}

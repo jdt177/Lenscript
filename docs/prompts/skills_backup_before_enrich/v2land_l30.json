@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l30",
+  "version": "1.0.0",
+  "title": "电影感城市街拍",
+  "category": "街拍",
+  "summary": "城市照调成电影感街头纪实。",
+  "description": "城市照调成电影感街头纪实。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把这张照片处理成电影感城市街拍：35mm 街拍视角，平视或略低角度，强调街道纵深与引导线（路沿、招牌、人影），自然光或霓虹侧逆光，人物（若有）抓拍自然、允许轻微运动模糊与景深虚化，青橙或胶片调色，真实都市氛围与烟火气。保留建筑轮廓、招牌与街道结构可辨认，不摆拍、不虚假、不杂乱堆砌。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "摆拍、虚假、廉价霓虹、杂乱、畸变",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "街拍",
+    "城市",
+    "电影感",
+    "纪实"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L30_street.png",
+  "enabled": true
+}

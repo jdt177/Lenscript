@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p13",
+  "version": "1.0.0",
+  "title": "90s 千禧 Y2K",
+  "category": "复古",
+  "summary": "做千禧年 Y2K 潮酷风。",
+  "description": "做千禧年 Y2K 潮酷风。 适用模型：gpt-image-2。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份与五官可辨认，改造成 2000 年代初的 Y2K 千禧风：低腰裤或露脐装、金属/亮片元素、细框墨镜、挑染或戴发夹的发型，配闪粉高光与冷调闪光灯直拍感；背景可带拍立得或数码相机特有的色偏与颗粒。像 2003 年的潮流自拍，不要换脸。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "现代极简、换脸、过时失败、糊",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "Y2K",
+    "千禧",
+    "复古",
+    "潮流"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p13.png",
+  "enabled": true
+}

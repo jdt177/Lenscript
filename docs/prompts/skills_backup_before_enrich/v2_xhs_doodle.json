@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.xhs_doodle",
+  "version": "1.0.0",
+  "title": "小红书手绘涂鸦",
+  "category": "创意",
+  "summary": "自拍叠加手绘涂鸦做小红书封面。",
+  "description": "自拍叠加手绘涂鸦做小红书封面。 适用模型：gpt-image-2。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把这张照片编辑成小红书可爱手绘涂鸦风，保持原图人物、脸、姿势、服装、光线和背景自然不变，只叠加涂鸦。用白色和粉色墨水手绘：沿人物身体描一圈白色描边、星星、爱心、闪光、箭头、小花、俏皮漩涡，以及简短手写中文短句如「今日份开心」「元气满满」。可加 2-3 个迷你 chibi 小分身（同发型同衣服）摆出不同可爱动作，但克制不要拥挤。整体干净、柔和、温暖。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "overcrowded, oversaturated, heavy filter, changing the person",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "涂鸦",
+    "小红书",
+    "封面",
+    "手绘",
+    "爆款"
+  ],
+  "coverAsset": "assets/skills/covers/cn_xhs_doodle.png",
+  "enabled": true
+}

@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l06",
+  "version": "1.0.0",
+  "title": "星空银河增强",
+  "category": "风景",
+  "summary": "夜拍星空噪点多、银河不明显。",
+  "description": "夜拍星空噪点多、银河不明显。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "增强这张星空照片：提升银河与星点细节、降低噪点，还原深邃纯净的夜空与银河结构；地景适度提亮但保留自然暗部与层次，星空与地景曝光平衡，色调偏冷蓝紫、星星自然。不要出现重影、涂抹、假星光或过度提亮导致灰蒙。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "重影、噪点、假星光、灰蒙、过曝",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "星空",
+    "银河",
+    "夜景",
+    "降噪",
+    "风景"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l06.png",
+  "enabled": true
+}

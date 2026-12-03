@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l27",
+  "version": "1.0.0",
+  "title": "极简摄影 + 插画上下对照海报",
+  "category": "旅行",
+  "summary": "上实拍、下极简抽象插画的对照海报。",
+  "description": "上实拍、下极简抽象插画的对照海报。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "为上传的图片独立制作一张高级极简海报，不做拼接。上下两部分严格 1:1，各占画面 50%。上半部分保留原图主体身份、结构、姿态、真实质感、自然光影与色彩氛围，仅轻微高级调色，具艺术杂志与展览图像质感；可延展背景适配画幅，不拉伸扭曲改变主体，没有文字。下半部分提取原图主体最具识别性的轮廓与结构，用简洁几何形状、扁平色块、细线条和留白做极简抽象化表达，避免写实插画与复杂细节，让人一眼识别主体；配色从上方照片提取，可加入少量水平线/结构线；象牙白背景、大面积留白、主体居中、构图平衡克制，在负空间内加 2–3 个极简无衬线小排版块。整体高级、现代、安静、艺术化，避免廉价矢量感与模板感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "拼接、廉价矢量、卡通、模板感、文字乱码",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "海报",
+    "极简",
+    "插画",
+    "上下对照",
+    "旅行"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l27.png",
+  "enabled": true
+}

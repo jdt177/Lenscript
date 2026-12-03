@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p04",
+  "version": "1.0.0",
+  "title": "去痘去瑕疵（保留肤质）",
+  "category": "人像",
+  "summary": "有痘印、斑点、小瑕疵的证件/社交照。",
+  "description": "有痘印、斑点、小瑕疵的证件/社交照。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份、五官、表情、发型、姿势与光线不变，只清理面部瑕疵：去除痘痘、痘印、色斑、红血丝与局部泛红，均匀肤色。必须保留真实皮肤纹理与毛孔，不要磨皮成塑料，不要改变脸型与五官，不要过度美白。清理后仍能看出这是同一张真实照片。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "塑料皮肤、过度磨皮、换脸、改变肤色、假面",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "人像",
+    "祛痘",
+    "瑕疵",
+    "自然"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p04.png",
+  "enabled": true
+}

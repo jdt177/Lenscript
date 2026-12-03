@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p10",
+  "version": "1.0.0",
+  "title": "富士 Classic Chrome 质感",
+  "category": "复古",
+  "summary": "想做纪实/街拍感的富士胶片。",
+  "description": "想做纪实/街拍感的富士胶片。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将照片调成富士 Classic Chrome 胶片质感：低饱和、偏冷的青灰暗部、克制的红色与绿色、较强层次与轻微对比、细腻颗粒。整体偏纪实、街拍、克制高级的日系杂志感。保持人物与构图不变，真实照片，不要艳丽滤镜。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "艳丽、过饱和、暖黄、数码感、塑料",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "胶片",
+    "富士",
+    "纪实",
+    "低饱和",
+    "复古"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p10.png",
+  "enabled": true
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p43",
+  "version": "1.0.0",
+  "title": "模糊 / 低清增强",
+  "category": "修复",
+  "summary": "低清、模糊、噪点多的照片增强。",
+  "description": "低清、模糊、噪点多的照片增强。 适用模型：gpt-image-2、seedream、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "提升这张照片的清晰度与细节：去噪、去模糊、适当锐化，恢复皮肤与发丝纹理，自然提升分辨率；保持人物身份、表情与构图完全不变，不要改变风格，不要过度锐化产生光晕，不要产生塑料感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "光晕、过度锐化、塑料感、改变身份、噪点",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "清晰增强",
+    "去噪",
+    "去模糊",
+    "修复"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p43.png",
+  "enabled": true
+}

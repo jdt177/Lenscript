@@ -1,0 +1,51 @@
+{
+  "app": "Lenscript",
+  "theme": "Obsidian / 暗色专业摄影",
+  "unit": "logical pixels (dp)",
+  "colors": {
+    "background": "#0B0B0C",
+    "surface": "#1A1A1D",
+    "surfaceElevated": "#242428",
+    "divider": "#323237",
+    "primary": "#F8D24B",
+    "primaryPressed": "#E2B83D",
+    "primaryOn": "#101011",
+    "textPrimary": "#F5F5F6",
+    "textSecondary": "#AAAAB2",
+    "textTertiary": "#75757D",
+    "accentCool": "#7CA6FF",
+    "success": "#66C48F",
+    "error": "#FF746A",
+    "scrim": "#00000099"
+  },
+  "spacing": [
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32
+  ],
+  "radius": {
+    "small": 8,
+    "medium": 12,
+    "large": 16,
+    "extraLarge": 24
+  },
+  "typography": {
+    "fontFamily": "system sans-serif / Noto Sans SC fallback",
+    "title": 24,
+    "section": 18,
+    "body": 14,
+    "button": 16,
+    "caption": 12
+  },
+  "dimensions": {
+    "screenHorizontalPadding": 20,
+    "primaryButtonHeight": 54,
+    "bottomNavHeight": 64,
+    "minTouchTarget": 48,
+    "photoGridGap": 4
+  }
+}

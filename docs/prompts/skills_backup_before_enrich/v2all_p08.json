@@ -1,0 +1,37 @@
+{
+  "id": "lenscript.v2.p08",
+  "version": "1.0.0",
+  "title": "逆光人像修复",
+  "category": "人像",
+  "summary": "背光拍摄导致脸部发黑、发灰。",
+  "description": "背光拍摄导致脸部发黑、发灰。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份、姿势、服装与背景光斑位置不变。修复逆光问题：提亮脸部暗部并还原自然肤色，恢复面部细节与眼神，同时保留背景逆光的氛围感与光晕。不要把人脸提成惨白，不要破坏背景高光，整体过渡自然，真实摄影感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "惨白、死黑、HDR、光晕过曝、脏灰",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "人像",
+    "逆光",
+    "补光"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p08.png",
+  "enabled": true
+}

@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.v2.p49",
+  "version": "1.0.0",
+  "title": "白底商品主图",
+  "category": "电商",
+  "summary": "产品换纯白底做主图。",
+  "description": "产品换纯白底做主图。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把产品抠出放到纯白无缝背景上：产品居中、比例适中、边缘干净清晰，保留真实材质与细节，打柔和均匀的棚拍光，产品下方有轻微自然接触阴影。保持产品款式、颜色、文字、logo 完全不变，适合天猫/京东白底主图规范。不要改变产品、不要多余道具。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "改变产品、多余道具、边缘毛糙、脏背景",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "白底",
+    "主图",
+    "电商",
+    "抠图"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p49.png",
+  "enabled": true
+}

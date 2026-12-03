@@ -1,0 +1,37 @@
+{
+  "id": "lenscript.v2.p07",
+  "version": "1.0.0",
+  "title": "高级磨皮（保纹理）",
+  "category": "人像",
+  "summary": "需要干净高级的皮肤但不要假面。",
+  "description": "需要干净高级的皮肤但不要假面。 适用模型：gpt-image-2、nano-banana-pro、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "对这张人像做高级质感磨皮：柔化皮肤表面细小瑕疵与噪点，同时强力保留皮肤毛孔、纹理与自然阴影，形成奶油般细腻但有真实质感的皮肤。保留五官锐度与眼神清晰。整体像高端商业人像摄影，不要塑料感、不要糊成一团、不要改变身份。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "塑料、糊、磨平、无纹理、过度锐化、换脸",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "人像",
+    "磨皮",
+    "高级感"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p07.png",
+  "enabled": true
+}

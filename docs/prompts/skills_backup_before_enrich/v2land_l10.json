@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l10",
+  "version": "1.0.0",
+  "title": "吉卜力田园风景",
+  "category": "风格化",
+  "summary": "风景转宫崎骏手绘动画背景。",
+  "description": "风景转宫崎骏手绘动画背景。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "将这张风景转成吉卜力/宫崎骏动画背景：干净的手绘线稿、柔和的水彩与厚涂结合的背景、通透的蓝天与蓬松白云、温暖阳光与自然元素（草地、树影、微风），色调清新治愈，细节丰富的手绘动画美术。不要 3D 感、不要写实照片感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "3D、写实照片、脏线稿、过饱和",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "吉卜力",
+    "田园",
+    "动画",
+    "治愈",
+    "风格化"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l10.png",
+  "enabled": true
+}

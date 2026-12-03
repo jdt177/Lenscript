@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l19",
+  "version": "1.0.0",
+  "title": "沙漠沙丘增强",
+  "category": "风景",
+  "summary": "沙漠照片缺乏曲线与层次。",
+  "description": "沙漠照片缺乏曲线与层次。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "增强这张沙漠/戈壁照片：强化沙丘起伏的曲线与光影对比，细腻沙纹质感，暖色日落或清冷蓝调天空，空气透视与热浪感自然。保持构图不变，真实风光摄影，不要过饱和、不要纹理重复。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过饱和、纹理重复、畸变",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "沙漠",
+    "沙丘",
+    "光影",
+    "风景"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l19.png",
+  "enabled": true
+}

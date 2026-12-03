@@ -1,0 +1,38 @@
+{
+  "id": "lenscript.land.l17",
+  "version": "1.0.0",
+  "title": "樱花春日增强",
+  "category": "风景",
+  "summary": "樱花照偏灰或过曝。",
+  "description": "樱花照偏灰或过曝。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "增强这张春日樱花照片：粉白樱花通透柔和，花瓣层次与飘落自然，背景柔和虚化，整体明媚清新、暖调自然光，空气感强。保持构图不变，不要过饱和、不要塑料感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "过饱和、塑料感、过曝、杂色",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "樱花",
+    "春日",
+    "清新",
+    "风景"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2land_l17.png",
+  "enabled": true
+}

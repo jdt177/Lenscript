@@ -1,0 +1,37 @@
+{
+  "id": "lenscript.v2.p45",
+  "version": "1.0.0",
+  "title": "去反光 / 去眼镜反光",
+  "category": "修复",
+  "summary": "眼镜反光、玻璃反光遮住眼睛。",
+  "description": "眼镜反光、玻璃反光遮住眼睛。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份、五官、表情与构图不变，去除眼镜镜片上的反光与眩光，恢复被反光遮住的眼睛与眼神，镜片保持透明自然，保留镜框结构。不要改变脸型与五官，不要留下涂抹痕迹，真实摄影感。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "涂抹痕迹、眼睛变形、换脸、镜框变形",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "去反光",
+    "眼镜",
+    "修复"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p45.png",
+  "enabled": true
+}

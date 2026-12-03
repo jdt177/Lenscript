@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p30",
+  "version": "1.0.0",
+  "title": "油画 / 水彩",
+  "category": "创意",
+  "summary": "照片转油画或水彩画。",
+  "description": "照片转油画或水彩画。 适用模型：gpt-image-2、seedream。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "保持人物身份与特征可辨认，把照片重绘成【古典油画：厚重笔触、油彩质感、伦勃朗式光影 / 水彩：透明水色晕染、留白、轻快笔触】，整体有手绘艺术感与纸张/画布纹理。不要照片写实感、不要 3D、不要糊成一团。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "照片写实、3D、模糊、脏色",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "油画",
+    "水彩",
+    "绘画",
+    "艺术",
+    "创意"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p30.png",
+  "enabled": true
+}

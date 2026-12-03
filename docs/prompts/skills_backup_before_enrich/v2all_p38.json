@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.v2.p38",
+  "version": "1.0.0",
+  "title": "杂志封面排版",
+  "category": "合成",
+  "summary": "人像做成杂志封面，含刊名与标题。",
+  "description": "人像做成杂志封面，含刊名与标题。 适用模型：gpt-image-2。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "把这张人像做成一张高级时尚杂志封面：人物居中偏右，背景简洁有质感；顶部放置大号粗体刊名「LUMEN」，封面左下方排列 3 条白色小标题（如「秋日新肌」「自然即高级」「她的松弛感」），字体干净现代、排版讲究留白。保持人物身份与五官不变。整体像真实杂志封面，文字清晰不糊、不要乱码。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "乱码文字、文字糊、排版拥挤、换脸",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "杂志封面",
+    "排版",
+    "文字",
+    "时尚",
+    "合成"
+  ],
+  "coverAsset": "assets/skills/covers/cover_v2all_p38.png",
+  "enabled": true
+}

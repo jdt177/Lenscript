@@ -1,0 +1,39 @@
+{
+  "id": "lenscript.land.l20",
+  "version": "1.0.0",
+  "title": "雪山湖倒影",
+  "category": "风景",
+  "summary": "雪山湖景提升为壁纸级。",
+  "description": "雪山湖景提升为壁纸级。 适用模型：gpt-image-2、nano-banana-pro。",
+  "source": {
+    "type": "curated",
+    "author": "Lenscript",
+    "url": null,
+    "license": "整理"
+  },
+  "promptTemplate": "增强这张雪山湖景照片：雪山细节与倒影清晰，湖面平静如镜，前景岩石/野花的层次，清晨薄雾与丁达尔光，冷暖对比自然，广角国家地理质感。保持构图不变，真实摄影，不要畸变、不要过饱和。\n\n用户补充要求（可留空）：{{user_prompt}}",
+  "negativePrompt": "畸变、过饱和、过曝、糊",
+  "variables": [
+    {
+      "key": "user_prompt",
+      "label": "补充要求",
+      "type": "text",
+      "default": "",
+      "required": false
+    }
+  ],
+  "requires": [
+    "image_input",
+    "image_output",
+    "image_edit"
+  ],
+  "tags": [
+    "雪山",
+    "湖泊",
+    "倒影",
+    "广角",
+    "风景"
+  ],
+  "coverAsset": "assets/skills/covers/cover_L20_lakereflection.png",
+  "enabled": true
+}
