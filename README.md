@@ -90,7 +90,7 @@ assets/
   fonts/          # Noto Sans SC
 test/             # 单元 + Widget 测试
 test_screenshots/ # golden 截图测试
-docs/             # 建设方案、模型接入、Codex 接入、截图与交付说明
+docs/             # 模型接入、Codex 接入、截图与交付说明
 ```
 
 ## 数据与隐私

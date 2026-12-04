@@ -1,10 +1,25 @@
-# Lenscript 接入 Codex / GPT-Image（Magpie 本地网关）教程
+# Lenscript 接入 Codex / GPT-Image 教程（含多种方案）
 
-> 本文说明如何把本机已登录的 **Codex / GPT-Image** 能力，通过 **Magpie 本地网关**转换成 OpenAI 兼容接口，再接入 Lenscript。
+> 本文说明如何把 Codex / GPT-Image 能力接入 Lenscript。主线是 **Magpie 本地网关**，同时给出官方 API、Azure、OpenAI 兼容网关和国内图像 API 等备选方案。
 >
 > 适用范围：个人学习与自用。不要把网关直接暴露到公网；不要在本仓库、Issue 或日志中提交 API Key、访问令牌、私人照片或内网地址。
 
-## 0. 先理解链路
+## 0. 备选方案总览
+
+先按自己的条件选一条路线；下文第 1–3 节以 **方案 A：Magpie 本地网关** 为主线，其他方案见第 6 节。
+
+| 方案 | 适合场景 | 需要准备 | 合规/稳定性 | 是否用 Codex 订阅 |
+|---|---|---|---|---|
+| **A. Magpie 本地网关** | 电脑已登录 Codex，手机在同一局域网或 Tailscale | 电脑常开、Magpie、Codex 登录 | 个人自用；不要暴露公网 | 是 |
+| **B. Magpie + Tailscale Serve** | 不在同一 Wi-Fi，但不想让手机装 VPN | Tailscale 账号 | 仅 tailnet 可见 | 是 |
+| **C. 官方 OpenAI API Key** | 想长期稳定使用、愿意按量付费 | OpenAI API Key | 最直接、合规性最好 | 否（走官方 API） |
+| **D. Azure OpenAI** | 企业/区域数据合规、已有 Azure 资源 | Azure 资源、部署名、api-key | 企业级合规 | 否 |
+| **E. 自建/第三方 OpenAI 兼容网关** | 已有 one-api、new-api、LiteLLM、FastAIToken 等统一入口 | 网关地址、Key、确认支持 `/images/edits` | 取决于服务提供方 | 可选 |
+| **F. 国内官方图像编辑 API** | 不想使用 OpenAI 系，或需要国内网络 | 阿里云 DashScope、火山 Ark、Google Gemini 等 Key | 按各平台条款 | 否 |
+
+> **不推荐**：在 App 内嵌 ChatGPT/Codex 账号登录、逆向客户端接口或复用他人账号。这违反 OpenAI 等服务条款，Lenscript 也不提供此类能力。
+
+## 0.1 主线链路（方案 A：Magpie）
 
 ```
 Lenscript（Android 手机）

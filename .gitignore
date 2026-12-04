@@ -54,3 +54,7 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# 内部建设方案与规划素材（不发布到 GitHub）
+/Lenscript_Project_Plan/
+/docs/Lenscript_建设方案_Flutter_Android.md
