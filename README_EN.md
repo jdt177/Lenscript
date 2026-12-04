@@ -7,6 +7,8 @@ Lenscript is an Android AI photo-editing app built with Flutter. Pick a photo, b
 > **Positioning**: a personal BYOK (Bring Your Own Key) image workbench, not a hosted SaaS, with no vendor account bundled in the app.
 >
 > **Public release**: `v1.0.0` (`versionCode 1`, Android Debug APK, see [Releases](https://github.com/jdt177/Lenscript/releases/latest)).
+>
+> **Feedback**: [open a GitHub Issue](https://github.com/jdt177/Lenscript/issues) or email `jiangdt2000@gmail.com`.
 
 ![Home](docs/screenshots/01_home.png)
 

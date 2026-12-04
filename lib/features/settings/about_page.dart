@@ -1,12 +1,40 @@
 import 'package:material_ui/material_ui.dart';
+import 'package:package_info_plus/package_info_plus.dart';
 
 import '../../app/theme/app_colors.dart';
 import '../../app/theme/app_spacing.dart';
 import '../../app/theme/app_typography.dart';
 import '../../core/widgets/ls_card.dart';
 
-class AboutPage extends StatelessWidget {
+class AboutPage extends StatefulWidget {
   const AboutPage({super.key});
+
+  @override
+  State<AboutPage> createState() => _AboutPageState();
+}
+
+class _AboutPageState extends State<AboutPage> {
+  String _version = '1.0.0';
+  String _build = '1';
+
+  @override
+  void initState() {
+    super.initState();
+    _loadPackageInfo();
+  }
+
+  Future<void> _loadPackageInfo() async {
+    try {
+      final PackageInfo info = await PackageInfo.fromPlatform();
+      if (!mounted) return;
+      setState(() {
+        _version = info.version;
+        _build = info.buildNumber;
+      });
+    } catch (_) {
+      // 读取不到时保留默认值，不影响页面。
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -31,7 +59,7 @@ class AboutPage extends StatelessWidget {
                 const SizedBox(height: AppSpacing.x3),
                 Text('Lenscript', style: AppTypography.title),
                 const SizedBox(height: 4),
-                Text('用语言重塑影像 · v1.22.0', style: AppTypography.caption),
+                Text('用语言重塑影像 · v$_version（build $_build）'),
               ],
             ),
           ),
@@ -60,20 +88,54 @@ class AboutPage extends StatelessWidget {
             onTap: () => showLicensePage(
               context: context,
               applicationName: 'Lenscript',
-              applicationVersion: '1.22.0',
+              applicationVersion: '$_version+$_build',
             ),
           ),
           const SizedBox(height: AppSpacing.x3),
           LsCard(
-            child: Row(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
               children: <Widget>[
-                Icon(Icons.mail_outline_rounded, size: 18, color: AppColors.textSecondary),
-                const SizedBox(width: AppSpacing.x2),
-                Expanded(
-                  child: Text('反馈：feedback@lenscript.app',
-                      maxLines: 1,
-                      overflow: TextOverflow.ellipsis,
-                      style: AppTypography.caption.copyWith(color: AppColors.textSecondary)),
+                Row(
+                  children: <Widget>[
+                    Icon(Icons.mail_outline_rounded, size: 18, color: AppColors.textSecondary),
+                    const SizedBox(width: AppSpacing.x2),
+                    Expanded(
+                      child: SelectableText(
+                        '反馈邮箱：jiangdt2000@gmail.com',
+                        maxLines: 1,
+                        style: AppTypography.caption.copyWith(color: AppColors.textSecondary),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: AppSpacing.x2),
+                Row(
+                  children: <Widget>[
+                    Icon(Icons.link_rounded, size: 18, color: AppColors.textSecondary),
+                    const SizedBox(width: AppSpacing.x2),
+                    Expanded(
+                      child: SelectableText(
+                        'GitHub 项目：github.com/jdt177/Lenscript',
+                        maxLines: 1,
+                        style: AppTypography.caption.copyWith(color: AppColors.textSecondary),
+                      ),
+                    ),
+                  ],
+                ),
+                const SizedBox(height: AppSpacing.x2),
+                Row(
+                  children: <Widget>[
+                    Icon(Icons.bug_report_outlined, size: 18, color: AppColors.textSecondary),
+                    const SizedBox(width: AppSpacing.x2),
+                    Expanded(
+                      child: SelectableText(
+                        '问题反馈：github.com/jdt177/Lenscript/issues',
+                        maxLines: 1,
+                        style: AppTypography.caption.copyWith(color: AppColors.textSecondary),
+                      ),
+                    ),
+                  ],
                 ),
               ],
             ),

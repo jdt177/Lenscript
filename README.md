@@ -7,6 +7,8 @@ Lenscript 是一款面向 **Android** 的 AI 影像编辑 App（Flutter 实现�
 > **定位**：给个人使用的 BYOK（Bring Your Own Key）影像工作台，不是在线 SaaS，也不内置任何厂商账号。
 >
 > **当前公开版本**：`v1.0.0`（`versionCode 1`，Android Debug APK，见 [Releases](https://github.com/jdt177/Lenscript/releases/latest)）。
+>
+> **反馈与问题**：[提交 GitHub Issue](https://github.com/jdt177/Lenscript/issues) 或发邮件 `jiangdt2000@gmail.com`。
 
 ![首页](docs/screenshots/01_home.png)
 
