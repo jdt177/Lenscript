@@ -152,7 +152,49 @@ http://<机器名>.<你的tailnet>.ts.net:3425/v1
 - API Key / 访问令牌只保存在手机系统安全存储中；发布截图、日志或 GitHub 材料前请先脱敏。
 - 素材和第三方内容的版权/侵权处理细则见项目根目录 [DISCLAIMER.md](../DISCLAIMER.md) 与 [NOTICE.md](../NOTICE.md)。
 
-## 6. 参考
+## 6. 其他备选方案接入要点
+
+以下方案都在 Lenscript「模型与 API → 添加配置」中填写，只是协议、Base URL、模型不同。
+
+### 6.1 方案 C：官方 OpenAI API Key
+
+- 协议：OpenAI 图像编辑
+- Base URL：`https://api.openai.com/v1`
+- 模型：按 OpenAI 当前支持的图像编辑模型填写（例如 `gpt-image-1` 或服务端列出的新模型）
+- Key：OpenAI API Key。不需要 Codex 登录，费用按 OpenAI 官方计费。
+- 先确认 `GET https://api.openai.com/v1/models` 可用，并且账号/组织确实能调用 `/v1/images/edits`。
+
+### 6.2 方案 D：Azure OpenAI
+
+- 协议：Azure OpenAI 图像编辑
+- Base URL：`https://<资源名>.openai.azure.com`
+- 模型：填写你的**部署名**（deployment name），不是模型名
+- Key：Azure 资源密钥（`api-key`）
+- API 版本默认 `2025-04-01-preview`，按资源实际支持的版本调整。
+
+### 6.3 方案 E：自建/第三方 OpenAI 兼容网关
+
+- 协议：OpenAI 图像编辑
+- Base URL：网关的 `/v1` 地址，例如 `https://fast.ns.tisoz.com/v1`
+- 模型：按网关真实模型列表填写（例如 `gpt-image-2`）
+- 先验证 `GET /v1/models` 和 `POST /v1/images/edits`；很多中转站只实现 `/images/generations`，不支持 edits 时会返回 404。
+- 自建可选 one-api、new-api、LiteLLM，把多个上游统一成 OpenAI 兼容接口。Key 不要写进仓库。
+
+### 6.4 方案 F：国内官方图像编辑 API
+
+Lenscript 已内置对应协议，直接在「添加配置」选择即可：
+
+| 平台 | 协议 | Base URL | 模型 |
+|---|---|---|---|
+| 阿里云百炼 DashScope（千问图像） | DashScope Qwen 图像编辑 | `https://dashscope.aliyuncs.com` | `qwen-image-3.0-pro` 等 |
+| 阿里云百炼 Wanx | DashScope Wanx 图像编辑 | 同上 | Wanx 系列 |
+| 火山方舟 Seedream | 火山 Seedream 图像编辑 | `https://ark.cn-beijing.volces.com/api/v3` | 你的推理接入点/模型 ID |
+| Google Gemini | Gemini 图像编辑 | `https://generativelanguage.googleapis.com` | `gemini-2.5-flash-image` 等 |
+
+- 这些平台不依赖 Codex 订阅，按各自控制台计费和条款；具体可用模型以控制台为准。
+- 使用前同样点「检查连接」，并确认支持图像编辑（`/images/edits` 或对应的 image2image 接口）。
+
+## 7. 参考
 
 - [Lenscript 模型接入说明](模型接入说明_v1.5.0.md)
 - [Lenscript 主 README](../README.md)
